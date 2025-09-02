@@ -20,6 +20,7 @@ Additionally, complete the notebook located at *code/tabular.ipynb*
 ## Week 4
 Read chapter 9 of the [RL book](http://incompleteideas.net/book/the-book-2nd.html). Complete the following exercises
   * 9.1 (hard?), 9.4, 9.6 (hard?)
+
 Additionally, complete the notebook located at *code/neural-q.ipynb*
 
 ## Week 5
